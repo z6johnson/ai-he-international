@@ -3,12 +3,12 @@ window.NUD_META =
 {
   "baseline_version": "0.1.0",
   "baseline_date": "2026-07-24",
-  "last_scan": "2026-11-30",
+  "last_scan": "2026-12-07",
   "generated_by": "seed",
   "counts": {
     "entities": 51,
     "sources": 13,
-    "items": 530
+    "items": 564
   },
   "stale_after_days": 30
 }
